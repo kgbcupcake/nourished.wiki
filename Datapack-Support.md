@@ -252,7 +252,7 @@ This is useful for difficulty-locked modpacks or servers that need a consistent 
 ## 📚 Related Pages
 - [Community Tags](Community-Tags) *(coming soon)*
 - [Effects Reference](Effects-Reference)
-- [API Reference](API-Reference) *(coming soon)*
+- [API Reference](API-Reference)
 - [Configuration](Configuration)
 - [Home](Home)
 

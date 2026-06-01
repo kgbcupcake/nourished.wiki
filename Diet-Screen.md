@@ -64,7 +64,6 @@ Your daily intake at a glance.
 The calorie bar fills as you eat and resets at midnight (in-game time).
 
 | Calorie Level | Behavior |
-
 |---|---|
 | **Low** | You're hungry — eat something to restore health faster |
 | **Medium** | You're satisfied — normal health regeneration |

@@ -250,7 +250,7 @@ This is useful for difficulty-locked modpacks or servers that need a consistent 
 ---
 
 ## 📚 Related Pages
-- [Community Tags](Community-Tags) *(coming soon)*
+- [Community Tags](Community-Tags)
 - [Effects Reference](Effects-Reference)
 - [API Reference](API-Reference)
 - [Configuration](Configuration)

@@ -98,7 +98,7 @@ nourished:nutrients/dairy
 
 ---
 
-### Raw Food Tags — `nourished:raw_food/*`
+### Raw Food Tags `nourished:raw_food/*`
 
 Controls which raw food penalty tier an item triggers when eaten uncooked. Items not in any tier are assumed safe.
 

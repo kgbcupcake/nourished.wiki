@@ -1,5 +1,7 @@
 # HUD & Display
 
+![Mini-Hud](https://github.com/kgbcupcake/nourished/blob/main/Assets/nourished-MiniHud.gif)
+
 The Nourished HUD shows your six nutrient bars on screen while you play. It's fully customizable — you can move it, resize it, hide bars you don't need, and configure exactly when it appears.
 
 ---

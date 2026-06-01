@@ -87,7 +87,7 @@ Toggles under **Mod Options → Nourished → Spice of Life**:
 
 ---
 
-### 📖 Recipe Viewers — JEI / REI / EMI
+### 📖 Recipe Viewers  JEI / REI / EMI
 
 Nourished injects nutrient bar tooltips directly into JEI, REI, and EMI item views. Hover over any food item in a recipe viewer to see which nutrient group it belongs to and how much it fills the bar.
 

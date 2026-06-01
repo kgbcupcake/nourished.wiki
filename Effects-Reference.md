@@ -115,5 +115,5 @@ You can edit `effects.json` directly, or use the in-game **Effect Builder** unde
 - [Diet Screen](Diet-Screen)
 - [Food Groups](Food-Groups) *(coming soon)*
 - [Configuration](Configuration)
-- [Datapack Support](Datapack-Support) *(coming soon)*
+- [Datapack Support](Datapack-Support)
 - [Home](Home)

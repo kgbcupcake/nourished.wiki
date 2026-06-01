@@ -301,5 +301,5 @@ These registration methods exist but the systems behind them aren't active yet. 
 ## 📚 Related Pages
 - [Datapack Support](Datapack-Support)
 - [Effects Reference](Effects-Reference)
-- [KubeJS Scripting](KubeJS-Scripting) *(coming soon)*
+- [KubeJS Scripting](KubeJS-Scripting)
 - [Home](Home)

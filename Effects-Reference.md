@@ -113,7 +113,7 @@ You can edit `effects.json` directly, or use the in-game **Effect Builder** unde
 
 ## 📚 Related Pages
 - [Diet Screen](Diet-Screen)
-- [Food Groups](Food-Groups) *(coming soon)*
+- [Food Groups](Food-Groups)
 - [Configuration](Configuration)
 - [Datapack Support](Datapack-Support)
 - [Home](Home)

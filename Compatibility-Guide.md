@@ -111,7 +111,7 @@ From this tab you can also toggle built-in code compat and tag-based compat per 
 
 ## 🔌 Adding Compat for Your Mod
 
-### Option 1 — Ship a compat file with your mod
+### Option 1 Ship a compat file with your mod
 
 Create `data/<your_modid>/nourished_compat.json` in your mod's resources. Nourished picks this up automatically when both mods are installed:
 
@@ -137,11 +137,11 @@ Create `data/<your_modid>/nourished_compat.json` in your mod's resources. Nouris
 | `providesFoodTags` | `true` if your items use `c:foods/*` tags |
 | `handlesOwnNutrition` | `true` if your mod manages its own nutrition system |
 
-### Option 2 — Datapack override
+### Option 2  Datapack override
 
 Modpack authors can drop `config/nourished/compat_overrides.json` to override any compat entry without touching mod files. Same format as above.
 
-### Option 3 — Java API
+### Option 3 Java API
 
 Register compat programmatically during mod init:
 

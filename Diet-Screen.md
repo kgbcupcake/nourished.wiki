@@ -120,5 +120,5 @@ To customize colors, open **Options → Mod Options → Nourished → HUD & Disp
 
 - [HUD & Display](HUD-&-Display)
 - [Getting Started](Getting-Started)
-- [Effects Reference](Effects-Reference) _(coming soon)_
+- [Effects Reference](Effects-Reference)
 - [Home](Home)

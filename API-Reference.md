@@ -27,7 +27,7 @@ And declare the dependency in your `mods.toml`:
     side = "BOTH"
 ```
 
-All public API is under the `dev.maire.nourished.api` package. **Never reference anything outside that package** — internal classes are not part of the API contract and may change without notice.
+All public API is under the `dev.maire.nourished.api` package. **Never reference anything outside that package**  internal classes are not part of the API contract and may change without notice.
 
 ---
 
@@ -51,7 +51,7 @@ float calories  = data.calories();
 FoodMemoryView memory = data.foodMemory();
 ```
 
-`NourishedPlayerData` is an immutable snapshot — safe to store and pass around.
+`NourishedPlayerData` is an immutable snapshot  safe to store and pass around.
 
 ### Get calorie count
 
@@ -79,7 +79,7 @@ NourishedAPI.modifyNutrition(player, "proteins", 0.10f);
 NourishedAPI.modifyNutrition(player, "grains", -0.05f);
 ```
 
-`modifyNutrition` fires a `NutrientModifierEvent` before applying — other mods can intercept and modify or cancel the change.
+`modifyNutrition` fires a `NutrientModifierEvent` before applying  other mods can intercept and modify or cancel the change.
 
 > Must be called **server-side** for changes to sync to the client correctly.
 
@@ -87,7 +87,7 @@ NourishedAPI.modifyNutrition(player, "grains", -0.05f);
 
 ## 📋 Registration
 
-All registration must happen **during mod initialization** — before the server starts. Calling registration methods after init throws `IllegalStateException`.
+All registration must happen **during mod initialization**  before the server starts. Calling registration methods after init throws `IllegalStateException`.
 
 ### Register a custom nutrient
 
@@ -129,8 +129,8 @@ NourishedAPI.registerCustomEffect(effect);
 ```
 
 `ThresholdType` options:
-- `LOW` / `CRITICAL` — penalty fires when nutrient is **below** threshold
-- `BONUS` / `EXCESS` — buff fires when nutrient is **above** threshold
+- `LOW` / `CRITICAL`  penalty fires when nutrient is **below** threshold
+- `BONUS` / `EXCESS`  buff fires when nutrient is **above** threshold
 
 ### Register a compat entry
 
@@ -280,9 +280,9 @@ NourishedAPI.registerSeasonHook(new MySeasonHook());
 
 | Annotation | Meaning |
 |---|---|
-| `@ApiStatus.Stable` | Safe to use — breaking changes require a major version bump |
-| `@ApiStatus.Experimental` | May change without warning — use at your own risk |
-| `@ApiStatus.Internal` | Not for external use — no stability guarantee |
+| `@ApiStatus.Stable` | Safe to use  breaking changes require a major version bump |
+| `@ApiStatus.Experimental` | May change without warning  use at your own risk |
+| `@ApiStatus.Internal` | Not for external use  no stability guarantee |
 
 Everything in `NourishedAPI` is `@Stable` unless otherwise annotated. `NourishedSeasonHook` and `NutrientAbsorptionModifier` are currently `@Experimental`.
 
@@ -290,11 +290,11 @@ Everything in `NourishedAPI` is `@Stable` unless otherwise annotated. `Nourished
 
 ## ⚠️ What's Not Wired Yet
 
-These registration methods exist but the systems behind them aren't active yet. They're documented here for completeness — they'll be functional in a future version:
+These registration methods exist but the systems behind them aren't active yet. They're documented here for completeness they'll be functional in a future version:
 
-- `registerNutrientSynergy` — two-nutrient interaction effects
-- `registerFoodSynergy` — meal combo bonuses
-- `registerMilestone` — cumulative nutrition goals
+- `registerNutrientSynergy`  two-nutrient interaction effects
+- `registerFoodSynergy`  meal combo bonuses
+- `registerMilestone`  cumulative nutrition goals
 
 ---
 

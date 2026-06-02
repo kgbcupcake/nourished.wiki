@@ -1,6 +1,6 @@
 # Getting Started
 
-Nourished adds a six-group nutrition system to Minecraft. Eat a variety of foods to stay balanced and earn passive buffs — let any group drop too low and you'll start feeling the effects.
+Nourished adds a six-group nutrition system to Minecraft. Eat a variety of foods to stay balanced and earn passive buffs  let any group drop too low and you'll start feeling the effects.
 
 ---
 

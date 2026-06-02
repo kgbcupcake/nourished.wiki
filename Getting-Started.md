@@ -77,17 +77,40 @@ You can configure HUD behavior under **Options → Mod Options → Nourished →
 
 If updating from an earlier 0.2.x version:
 
-1. Close Minecraft
-2. Delete `config/nourished/scanner_spec.json`
-3. Launch the game and load your world
-4. Run `/nourished invalidatecache`
-5. Leave and rejoin the world
+### Required steps
 
-- This forces Nourished to rebuild its recipe inheritance cache, scanner data, and nutrient classifications using the newest compatibility rules. If foods still appear to have outdated nutrient categories after updating, repeat the cache invalidation step and rejoin.
-
-- Note: Manual cache invalidation is currently recommended for 0.2.x beta releases while the classification pipeline is evolving. This will be handled automatically in a future release.
+1. Close Minecraft  
+2. Delete `config/nourished/scanner_spec.json`  
+3. Launch the game and load your world  
+4. Run `/nourished invalidatecache`  
+5. Leave and rejoin the world  
 
 ---
+
+### What this does
+
+This forces Nourished to rebuild its:
+- food classification cache
+- scanner data
+- recipe inheritance results
+
+This ensures all foods use the latest compatibility rules.
+
+---
+
+### ⚠ Note (0.2.x Beta)
+
+During 0.2.x beta releases, manual cache invalidation may be required when updating due to ongoing changes in the classification system.
+
+This will be handled automatically in a future release.
+
+---
+
+### Troubleshooting
+
+If foods still appear outdated after updating:
+- repeat `/nourished invalidatecache`
+- rejoin the world
 
 ## Need Help?
 

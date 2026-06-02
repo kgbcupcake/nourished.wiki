@@ -1,6 +1,6 @@
 # Food Groups
 
-Nourished tracks six food groups. Eat a variety across all of them and you'll be rewarded — neglect any one group for too long and you'll start to feel it.
+Nourished tracks six food groups. Eat a variety across all of them and you'll be rewarded  neglect any one group for too long and you'll start to feel it.
 
 ---
 
@@ -144,7 +144,7 @@ Some foods don't fit neatly into one category. Here's how Nourished handles comm
 | Cheesecake | Dairy + Grains | Recipe inheritance from both |
 | Stews and soups | Varies | Inherits from main ingredients |
 
-> Multi-ingredient foods like stews and soups are often classified across multiple groups through recipe inheritance — eating a hearty stew can contribute to several bars at once.
+> Multi-ingredient foods like stews and soups are often classified across multiple groups through recipe inheritance  eating a hearty stew can contribute to several bars at once.
 
 ---
 
@@ -161,7 +161,7 @@ Both effects stay active as long as your diet stays balanced and fade when any g
 
 ## ⚖️ Balance Score
 
-The Diet Screen shows a **balance score** — how evenly spread your nutrition is across all six groups.
+The Diet Screen shows a **balance score**  how evenly spread your nutrition is across all six groups.
 
 | Score | What it means |
 |---|---|

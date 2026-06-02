@@ -1,6 +1,6 @@
 # Datapack Support
 
-Nourished is built to be extended. Everything from food classifications to custom nutrients to effect rules can be added or overridden through a standard Minecraft datapack — no code required.
+Nourished is built to be extended. Everything from food classifications to custom nutrients to effect rules can be added or overridden through a standard Minecraft datapack  (no code required).
 
 ---
 
@@ -39,7 +39,7 @@ Nourished supports the following directories:
 
 **Path:** `data/<namespace>/nourished/food_classifications/<id>.json`
 
-Maps a specific item or item tag directly to a nutrient group. This is the most common use case — telling Nourished exactly what a food is.
+Maps a specific item or item tag directly to a nutrient group. This is the most common use case  telling Nourished exactly what a food is.
 
 ### By item
 
@@ -203,7 +203,7 @@ Register explicit item-to-nutrient mappings for a specific mod. Useful for mods 
 
 **Path:** `data/<namespace>/nourished/food_families/<id>.json`
 
-Extend the keyword classification system. Nourished uses item name keywords to guess food groups — this lets you add new keyword-to-group mappings or override existing ones.
+Extend the keyword classification system. Nourished uses item name keywords to guess food groups  this lets you add new keyword-to-group mappings or override existing ones.
 
 ```json
 {

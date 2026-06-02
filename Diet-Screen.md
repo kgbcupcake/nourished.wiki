@@ -1,6 +1,6 @@
 # Diet Screen
 
-Your complete nutrition overview — available instantly from your inventory.
+Your complete nutrition overview  available instantly from your inventory.
 
 ![Diet Screen](https://github.com/kgbcupcake/nourished/blob/main/Assets/nourished-MainMenu.gif)
 
@@ -39,7 +39,7 @@ How evenly spread your nutrition is across all six groups.
 
 A higher balance score means better buffs from the **Balanced Diet** effect.
 
-> 💡 You don't need 100% balance to enjoy the mod — even 70+ is solid. The score just shows you where to diversify.
+> 💡 You don't need 100% balance to enjoy the mod  even 70+ is solid. The score just shows you where to diversify.
 
 ---
 
@@ -69,13 +69,13 @@ The calorie bar fills as you eat and resets at midnight (in-game time).
 | **Medium** | You're satisfied — normal health regeneration |
 | **Full** | You've eaten plenty — extra buffs active |
 
-> Calories are purely cosmetic in vanilla Minecraft — they just reflect your food intake. Mods like Pam's HarvestCraft or Nutritious Enough can use them for hunger mechanics.
+> Calories are purely cosmetic in vanilla Minecraft  they just reflect your food intake. Mods like Pam's HarvestCraft or Nutritious Enough can use them for hunger mechanics.
 
 ---
 
 ### 🍽️ Recently Eaten
 
-What you've had lately — a food memory that shows your last few meals.
+What you've had lately  a food memory that shows your last few meals.
 
 The list updates in real-time as you eat, helping you see:
 
@@ -108,7 +108,7 @@ To customize colors, open **Options → Mod Options → Nourished → HUD & Disp
 
 ## 💡 Tips
 
-**Read it often.** The Diet Screen is designed to be glanceable — check it when you're deciding what to eat next or want to see how your buffs are doing.
+**Read it often.** The Diet Screen is designed to be glanceable  check it when you're deciding what to eat next or want to see how your buffs are doing.
 
 **Balance, not perfection.** A balanced diet means better effects, but you don't need every group maxed. Focus on variety.
 

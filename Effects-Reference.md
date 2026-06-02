@@ -1,12 +1,12 @@
 # Effects Reference
 
-Nourished rewards a balanced diet with passive buffs — and penalizes neglect with debuffs. Everything runs automatically in the background. No potions required.
+Nourished rewards a balanced diet with passive buffs  and penalizes neglect with debuffs. Everything runs automatically in the background. No potions required.
 
 ---
 
 ## ⚖️ How It Works
 
-Effects are checked every 2 seconds based on your current nutrient levels. When a nutrient crosses a threshold, the associated effect kicks in or fades out. You don't need to do anything — just eat.
+Effects are checked every 2 seconds based on your current nutrient levels. When a nutrient crosses a threshold, the associated effect kicks in or fades out. You don't need to do anything  just eat.
 
 Effects fall into three categories:
 
@@ -29,7 +29,7 @@ When **all your nutrients** are above the bonus threshold, you'll receive:
 
 Both effects last as long as your diet stays balanced, and fade if any nutrient drops too low.
 
-> 💡 You don't need to keep every bar full — just above the bonus threshold (configurable, default is around 70%).
+> 💡 You don't need to keep every bar full  just above the bonus threshold (configurable, default is around 70%).
 
 ---
 
@@ -47,7 +47,7 @@ Each nutrient group has its own penalty. Let a group drop below the threshold an
 
 Penalties fade as soon as you eat something in that group and your nutrient bar recovers past the threshold.
 
-> The neglect threshold is configurable — by default it triggers around 25%.
+> The neglect threshold is configurable  by default it triggers around 25%.
 
 ---
 
@@ -71,7 +71,7 @@ Eating raw or undercooked meat will hurt you. The severity depends on how raw th
 | 🟠 **Medium** | Slowness + Weakness | 60 seconds |
 | 🔴 **Severe** | Poison + Nausea + Blindness | 60 seconds |
 
-A high **Proteins** nutrient level builds resistance to raw food penalties — the more protein you've eaten recently, the less severe the effects.
+A high **Proteins** nutrient level builds resistance to raw food penalties  the more protein you've eaten recently, the less severe the effects.
 
 > Raw food penalties can be disabled entirely in config under **Effects → Enable Raw Food Penalty**.
 

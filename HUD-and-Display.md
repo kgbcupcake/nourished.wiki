@@ -2,7 +2,7 @@
 
 ![Mini-Hud](https://github.com/kgbcupcake/nourished/blob/main/Assets/nourished-MiniHud.gif)
 
-The Nourished HUD shows your six nutrient bars on screen while you play. It's fully customizable — you can move it, resize it, hide bars you don't need, and configure exactly when it appears.
+The Nourished HUD shows your six nutrient bars on screen while you play. It's fully customizable  you can move it, resize it, hide bars you don't need, and configure exactly when it appears.
 
 ---
 
@@ -56,7 +56,7 @@ Re-enables hidden bars if they're above a second threshold. Only active when **H
 
 ### Reveal HUD on Nutrient Gain
 
-When enabled, a nutrient bar temporarily appears whenever that nutrient increases from eating — even if it would normally be hidden by the threshold settings.
+When enabled, a nutrient bar temporarily appears whenever that nutrient increases from eating even if it would normally be hidden by the threshold settings.
 
 The bar fades out after ~2 seconds.
 

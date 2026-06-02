@@ -1,6 +1,6 @@
 # Compatibility Guide
 
-Nourished is built to work with any mod that adds food — automatically, without configuration. This page covers how that works, what deep integrations exist, and how to add compat for your own mod.
+Nourished is built to work with any mod that adds food  automatically, without configuration. This page covers how that works, what deep integrations exist, and how to add compat for your own mod.
 
 ---
 
@@ -22,7 +22,7 @@ This means most food mods work out of the box without any manual setup. The Comp
 
 ## 🔧 Deep Integrations
 
-These mods have dedicated code-level integrations — installing them alongside Nourished unlocks additional mechanics.
+These mods have dedicated code-level integrations  installing them alongside Nourished unlocks additional mechanics.
 
 ---
 
@@ -91,7 +91,7 @@ Toggles under **Mod Options → Nourished → Spice of Life**:
 
 Nourished injects nutrient bar tooltips directly into JEI, REI, and EMI item views. Hover over any food item in a recipe viewer to see which nutrient group it belongs to and how much it fills the bar.
 
-No configuration needed — it activates automatically when any of these mods are installed.
+No configuration needed  it activates automatically when any of these mods are installed.
 
 ---
 

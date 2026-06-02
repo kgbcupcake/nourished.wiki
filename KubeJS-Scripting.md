@@ -199,11 +199,11 @@ onEvent("nourished.startup.register_profiles", event => {
 
 ## 💡 Tips
 
-**Use `nutrientModifier` for dynamic rules.** It's the most powerful hook — anything you can check about a player (effects, equipment, location) can influence how much nutrition they gain.
+**Use `nutrientModifier` for dynamic rules.** It's the most powerful hook  anything you can check about a player (effects, equipment, location) can influence how much nutrition they gain.
 
 **`setNutrientLevel` is direct.** It bypasses the modifier event and syncs immediately. Good for admin tools or death penalties. For gameplay mechanics, prefer modifying via `nutrientModifier`.
 
-**Registration is startup-only.** You can't register new nutrients or profiles from server scripts — only from `startup_scripts/` using the startup events.
+**Registration is startup-only.** You can't register new nutrients or profiles from server scripts  only from `startup_scripts/` using the startup events.
 
 ---
 

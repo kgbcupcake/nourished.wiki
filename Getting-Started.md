@@ -47,7 +47,7 @@ Nourished tracks six food groups:
 
 ## The HUD
 
-- Six color-coded bars appear on your screen while you play. Press **H** to enter edit mode — drag the HUD anywhere, resize it, and anchor it to any corner.
+- Six color-coded bars appear on your screen while you play. Press **H** to enter edit mode  drag the HUD anywhere, resize it, and anchor it to any corner.
 
 You can configure HUD behavior under **Options → Mod Options → Nourished → HUD & Display**:
 
@@ -65,7 +65,7 @@ You can configure HUD behavior under **Options → Mod Options → Nourished →
 
 ## Mod Compatibility
 
-- If a mod adds food with `FoodProperties`, Nourished handles it automatically through its classification pipeline — no config files to write. For foods that aren't classified correctly, you can fix them instantly using [Datapack Overrides](Datapack-Support).
+- If a mod adds food with `FoodProperties`, Nourished handles it automatically through its classification pipeline  no config files to write. For foods that aren't classified correctly, you can fix them instantly using [Datapack Overrides](Datapack-Support).
 
 - If you find a food that's missing or wrong, [open an issue](https://github.com/kgbcupcake/nourished/issues) and it'll be added to the bundled tags in the next release.
 

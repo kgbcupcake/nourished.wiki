@@ -6,7 +6,7 @@ Tags are the fastest and most reliable way to get food items classified correctl
 
 ## 🏷️ How Tags Work in Classification
 
-Nourished classifies food items through a multi-stage pipeline. Tags are **Stage 1** — the highest-priority signal. A tagged item will almost always be classified correctly, regardless of its name or recipe.
+Nourished classifies food items through a multi-stage pipeline. Tags are **Stage 1**  the highest-priority signal. A tagged item will almost always be classified correctly, regardless of its name or recipe.
 
 | Signal | Priority Multiplier |
 |---|---|
@@ -16,7 +16,7 @@ Nourished classifies food items through a multi-stage pipeline. Tags are **Stage
 | Keyword match | 2× |
 | Recipe inheritance | 1× |
 
-If an item has a `c:foods/vegetables` tag, Nourished treats that as very strong evidence it's a vegetable — stronger than anything else it can infer.
+If an item has a `c:foods/vegetables` tag, Nourished treats that as very strong evidence it's a vegetable stronger than anything else it can infer.
 
 ---
 

@@ -24,11 +24,12 @@ Nourished tracks six food groups and passively rewards players who eat a varied 
 - [Community Tags](Community-Tags) — How to classify modded foods via item tags
 - [Effects Reference](Effects-Reference) — Writing custom buff/debuff rules in effects.json
 
-### For Mod Developers
+### For Datapack Authors
 
-- [API Reference](API-Reference) — The `NourishedAPI` public interface
-- [KubeJS Scripting](KubeJS-Scripting) — Event hooks and scripting examples
-- [Compatibility Guide](Compatibility-Guide) — How the auto-classification pipeline works
+- [Datapack Support](Datapack-Support) — Override food classifications, add effects, customize nutrients
+- [Community Tags](Community-Tags) — How to classify modded foods via item tags
+- [Effects Reference](Effects-Reference) — Writing custom buff/debuff rules in effects.json
+
 
 ### For Mod Developers
 

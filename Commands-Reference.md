@@ -1,3 +1,1 @@
-## Commands Reference
-
 - Coming Soon

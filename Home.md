@@ -18,18 +18,21 @@ Nourished tracks six food groups and passively rewards players who eat a varied 
 - [HUD & Display](HUD-and-Display) — Customizing the nutrition HUD
 - [Food Groups](Food-Groups) — The six nutrient categories and their effects
 - [Commands Reference](Commands-Reference) — Administrative and debugging commands
-- [Server Administration](Server-Administration) — Multiplayer setup, permissions, synchronization, and administration
+- [Server Administration](Server — Administration) — Multiplayer setup, permissions, synchronization, and administration
+- [Multiplayer & Sync](Multiplayer-Sync) — (Coming Soon After once beta.4 Lands)
 
 - [Datapack Support](Datapack-Support) — Override food classifications, add effects, customize nutrients
 - [Community Tags](Community-Tags) — How to classify modded foods via item tags
 - [Effects Reference](Effects-Reference) — Writing custom buff/debuff rules in effects.json
+- [Validation Reports](Validation-Reports) — (Coming-Soon)
+- [Classification Pipeline](Classification-Pipeline) — (Coming-Soon)
 
 ### For Datapack Authors
 
 - [Datapack Support](Datapack-Support) — Override food classifications, add effects, customize nutrients
 - [Community Tags](Community-Tags) — How to classify modded foods via item tags
 - [Effects Reference](Effects-Reference) — Writing custom buff/debuff rules in effects.json
-
+- [Diagnostics & Tracing](Diagnostics-Tracing) — (Coming-Soon)
 
 ### For Mod Developers
 

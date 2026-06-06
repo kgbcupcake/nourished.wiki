@@ -17,6 +17,7 @@ Nourished tracks six food groups and passively rewards players who eat a varied 
 - [Configuration](Configuration) — Every config option explained
 - [HUD & Display](HUD-and-Display) — Customizing the nutrition HUD
 - [Food Groups](Food-Groups) — The six nutrient categories and their effects
+- [Commands Reference](Commands-Reference) — Administrative and debugging commands
 
 ### For Datapack Authors
 

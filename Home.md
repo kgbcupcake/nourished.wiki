@@ -41,30 +41,30 @@ Nourished tracks six food groups and passively rewards players who eat a varied 
 
 🚧 Current Status
 
-Nourished is currently in active beta development.
+- Nourished is currently in active beta development.
 
-Core Systems
-✔ Nutrition system
-✔ Food classification
-✔ HUD
-✔ Datapack support
-✔ Community tags
-✔ Mod compatibility
+- Core Systems
+* ✔ Nutrition system
+* ✔ Food classification
+* ✔ HUD
+* ✔ Datapack support
+* ✔ Community tags
+* ✔ Mod compatibility
 
-Infrastructure
-✔ Classification tracing
-✔ Diagnostic reporting
-✔ Validation tooling
+- Infrastructure
+* ✔ Classification tracing
+* ✔ Diagnostic reporting
+* ✔ Validation tooling
 
-In Progress
-🔄 Server-authoritative synchronization
-🔄 Validation engine
-🔄 Crash diagnostics
+- In Progress
+* 🔄 Server-authoritative synchronization
+* 🔄 Validation engine
+* 🔄 Crash diagnostics
 
-Planned
-📋 Nourished Compiler
-📋 Advanced diagnostics
-📋 Additional datapack tooling
+- Planned
+* 📋 Nourished Compiler
+* 📋 Advanced diagnostics
+* 📋 Additional datapack tooling
 
 ---
 

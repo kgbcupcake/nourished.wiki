@@ -30,6 +30,12 @@ Nourished tracks six food groups and passively rewards players who eat a varied 
 - [KubeJS Scripting](KubeJS-Scripting) — Event hooks and scripting examples
 - [Compatibility Guide](Compatibility-Guide) — How the auto-classification pipeline works
 
+### For Mod Developers
+
+- [API Reference](API-Reference) — The `NourishedAPI` public interface
+- [KubeJS Scripting](KubeJS-Scripting) — Event hooks and scripting examples
+- [Compatibility Guide](Compatibility-Guide) — How the auto-classification pipeline works
+
 ---
 
 | Resource | Link |

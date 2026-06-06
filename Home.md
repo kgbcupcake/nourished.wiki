@@ -21,6 +21,8 @@ Nourished tracks six food groups and passively rewards players who eat a varied 
 - [Server Administration](Server-Administration) — Multiplayer setup, permissions, synchronization, and administration
 - [Multiplayer & Sync](Multiplayer-Sync) — (Coming Soon After once beta.4 Lands)
 
+### For Datapack Authors
+
 - [Datapack Support](Datapack-Support) — Override food classifications, add effects, customize nutrients
 - [Community Tags](Community-Tags) — How to classify modded foods via item tags
 - [Effects Reference](Effects-Reference) — Writing custom buff/debuff rules in effects.json

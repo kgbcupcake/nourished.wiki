@@ -3,7 +3,7 @@ Welcome to the nourished wiki!
 
 ![Main Menu](https://github.com/kgbcupcake/nourished/blob/main/Assets/nourished_banner.png)
 
-> A lightweight nutrition system for NeoForge 1.21.1 that rewards balanced diets without turning survival into micromanagement.
+> Nourished is a nutrition framework for NeoForge 1.21.1 that automatically classifies foods from hundreds of mods, rewards dietary variety, and provides powerful datapack, validation, and compatibility tools for modpacks and developers.
 
 Nourished tracks six food groups and passively rewards players who eat a varied diet — no spreadsheets required. It's designed to work automatically with any mod that adds food, and is built as a framework other mods and modpacks can extend.
 
@@ -39,9 +39,32 @@ Nourished tracks six food groups and passively rewards players who eat a varied 
 | 🐛 Issues | [Report a bug](https://github.com/kgbcupcake/nourished/issues) |
 ---
 
-## 🚧 Status
+🚧 Current Status
 
-Nourished is currently in **active beta**. The core nutrition system, HUD, and auto-classification pipeline are stable. Some advanced API features (nutrient synergies, food synergy bonuses, milestone rewards) are registered but not yet fully wired into gameplay — these are planned for a future release.
+Nourished is currently in active beta development.
+
+Core Systems
+✔ Nutrition system
+✔ Food classification
+✔ HUD
+✔ Datapack support
+✔ Community tags
+✔ Mod compatibility
+
+Infrastructure
+✔ Classification tracing
+✔ Diagnostic reporting
+✔ Validation tooling
+
+In Progress
+🔄 Server-authoritative synchronization
+🔄 Validation engine
+🔄 Crash diagnostics
+
+Planned
+📋 Nourished Compiler
+📋 Advanced diagnostics
+📋 Additional datapack tooling
 
 ---
 

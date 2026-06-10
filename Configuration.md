@@ -2,59 +2,27 @@
 
 Nourished is designed to work out of the box with minimal setup. Most players will never need to edit configuration files manually.
 
-> 💡 **Tip:** Almost every setting can be changed in-game through Cloth Config.
+💡 **Tip:** Almost every setting can be changed in-game through Cloth Config.
 
 ---
 
 ## 🎮 Opening the Configuration Menu
 
-Open the configuration screen from:
-
 **Options → Mod Options → Nourished**
-or
-**Mods → Nourished → Configure**
 
 ---
 
 ## 🖥️ HUD & Display
 
-The nutrition HUD is fully customizable.
-
-### Edit Mode
+The nutrition HUD is fully customizable. See [HUD & Display](HUD-and-Display) for all options.
 
 Press **H** in-game to enter HUD edit mode.
-
-While editing, you can:
-
-- Drag the HUD anywhere on screen
-- Change anchor positions
-- Resize the display
-- Preview nutrient bars before confirming placement
-
----
-
-### Display Settings
-
-**Hide Healthy Bars**
-Automatically hides nutrient bars once they reach a healthy level. Perfect for reducing screen clutter during normal gameplay.
-
-**Show On Change**
-Temporarily reveals nutrient bars whenever eating food changes your nutrition values.
-
-**Show Zero Values**
-Controls whether completely empty nutrients remain visible.
-
-**Vertical Layout**
-Displays bars vertically instead of horizontally.
-
-**Background Opacity**
-Adjusts the transparency of the HUD background.
 
 ---
 
 ## 🥗 Nutrition System
 
-Nourished tracks six nutritional groups:
+Nourished tracks five nutritional groups:
 
 | Nutrient | Description |
 |---|---|
@@ -62,52 +30,55 @@ Nourished tracks six nutritional groups:
 | 🥦 Vegetables | Crops, greens, vegetables |
 | 🥩 Proteins | Meat, fish, eggs, protein-rich foods |
 | 🍎 Fruits | Fruit and fruit-based foods |
-| 🍬 Sugars | Sweet foods and desserts |
 | 🥛 Dairy | Milk, cheese, yogurt, butter |
 
 Maintaining a balanced diet provides passive bonuses while neglecting categories may result in penalties.
 
 ---
 
+## ⚙️ Module Toggles
+
+Every Nourished feature can be toggled independently:
+
+- Nutrition decay
+- Effects (buffs and penalties)
+- HUD display
+- Toasts and notifications
+- Calorie tracking
+- Diet Screen
+- Raw food penalties
+- Eating at full hunger (`blockHeavyMeals`, `blockLightFood`)
+
+Modpack authors can lock modules server-side via datapack. See [Datapack Support](Datapack-Support).
+
+---
+
 ## ⚙️ Scanner & Cache Data
 
-Nourished automatically scans installed mods and classifies foods during startup.
-
-Generated data is stored in:
+Nourished uses MarieLib's scanner to classify foods. Generated data is stored in:
 
 ```
 config/nourished/
 ```
 
----
-
 ### Rebuilding Classification Data
 
 If classifications appear outdated after updating:
 
-**1. Delete**
-```
-config/nourished/scanner_spec.json
-```
+1. Delete `config/nourished/scanner_spec.json`
+2. Launch Minecraft and load into your world
+3. Run `/nourished invalidatecache`
+4. Rejoin the world
 
-**2. Launch Minecraft** and load into your world.
+⚠️ Recommended after updating between 0.2.x beta versions.
 
-**3. Run**
-```
-/nourished invalidatecache
-```
-
-**4. Rejoin** — leave and rejoin the world to rebuild cached nutrition data.
-
-> ⚠️ Recommended after updating between 0.2.x beta versions.
+For scanner diagnostics, see the [MarieLib wiki](https://github.com/kgbcupcake/MarieLib/wiki/Diagnostics-and-Tracing).
 
 ---
 
 ## 📦 Datapack Overrides
 
-Need to fix a food classification immediately? Nourished supports datapack overrides, allowing you to add or adjust nutrient tags without waiting for a mod update.
-
-➡️ **[Datapack Support](Datapack-Support)**
+Override nutrient classifications immediately through datapacks — no mod update required. See [Datapack Support](Datapack-Support).
 
 ---
 
@@ -117,24 +88,19 @@ Need to fix a food classification immediately? Nourished supports datapack overr
 
 1. Rebuild scanner data (see above)
 2. Check for conflicting datapack overrides
-3. Update to the latest version
-4. [Report the item on GitHub](https://github.com/kgbcupcake/nourished/issues)
+3. Run `/nourished debug held` — see [MarieLib Diagnostics](https://github.com/kgbcupcake/MarieLib/wiki/Diagnostics-and-Tracing)
+4. Report the item on GitHub
 
 **HUD isn't visible**
 
 - Verify HUD is enabled in config
-- Check that bars aren't hidden by display threshold settings
-- Reset HUD position by pressing H and dragging it back on screen
+- Check hide-threshold settings
+- Press H and reposition the HUD
 
 ---
 
 ## 📚 Related Pages
 
-- [Getting Started](Getting-Started)
+- [HUD & Display](HUD-and-Display)
+- [Effects Reference](Effects-Reference)
 - [Datapack Support](Datapack-Support)
-- [Home](Home)
-- [Report an issue](https://github.com/kgbcupcake/nourished/issues)
-
----
-
-> 🍽️ Nourished automatically supports thousands of food items through its runtime classification and recipe inheritance systems, making it compatible with large modpacks without requiring manual setup.

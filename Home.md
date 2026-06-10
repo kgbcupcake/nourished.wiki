@@ -3,7 +3,7 @@ Welcome to the nourished wiki!
 
 ![Main Menu](https://github.com/kgbcupcake/nourished/blob/main/Assets/nourished_banner.png)
 
-> Nourished is a nutrition framework for NeoForge 1.21.1 that automatically classifies foods from hundreds of mods, rewards dietary variety, and provides powerful datapack, validation, and compatibility tools for modpacks and developers.
+> Nourished is a NeoForge 1.21.1 nutrition mod built on MarieLib. It tracks six food groups, rewards players for eating a varied diet, and ships with broad modded food support through community tags and a curated compatibility layer — no configuration required. Modpack authors get a full datapack override stack; mod developers get a Java API.
 
 Nourished tracks six food groups and passively rewards players who eat a varied diet no spreadsheets required. It's designed to work automatically with any mod that adds food, and is built as a framework other mods and modpacks can extend.
 

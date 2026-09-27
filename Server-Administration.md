@@ -1,78 +1,34 @@
 # Server Administration
 
-Nourished fully supports dedicated NeoForge servers and multiplayer. Both **Nourished** and **MarieLib** must be installed on the server and all connecting clients.
+Nourished supports dedicated NeoForge servers and multiplayer. Nutrition tracking and gameplay decisions are handled by the server, with player data and relevant configuration synchronized to clients.
 
 ---
 
 ## 📦 Installing on a Server
 
+Install matching versions of **Nourished** and **MariesLib** on the server and every connecting client.
+
 | Component | Server | Clients |
 |---|---|---|
-| MarieLib 1.0.0+ | ✅ Required | ✅ Required |
-| Nourished | ✅ Required | ✅ Required |
+| Nourished | Required | Required |
+| MariesLib 0.1.1-beta.5 or later | Required | Required |
+| Cloth Config | — | Required for the client configuration screen |
 
-Before opening to players, verify matching versions of Minecraft, NeoForge, MarieLib, and Nourished.
-
----
-
-## 🌐 Multiplayer
-
-Nutrition values are server-authoritative. The server controls nutrient levels, effects, and classifications. Clients receive synchronized data automatically.
-
-If players report mismatched nutrition values:
-
-1. Verify same Nourished and MarieLib versions
-2. Run `/nourished reload`
-3. Have affected players rejoin
-
-For sync infrastructure details, see [MarieLib Multiplayer & Sync](https://github.com/kgbcupcake/MarieLib/wiki/Multiplayer-and-Sync).
+Make sure the server and clients also use compatible Minecraft and NeoForge versions.
 
 ---
 
-## 🔄 Reloading
+## 🌐 Multiplayer and Synchronization
 
-After datapack changes:
+The server is authoritative for player nutrient values and applies nutrition effects. Nourished synchronizes player tracking data and configuration needed by clients for display.
 
-```
-/nourished reload
-```
-
-If only classifications changed:
-
-```
-/nourished invalidatecache
-```
+Common gameplay settings and datapack-provided nutrition data should be configured on the server. HUD and Diet Screen layout settings are client-side.
 
 ---
 
-## 🧰 Useful Commands
+## 🔄 Reloading Data
 
-| Command | Purpose |
-|---|---|
-| `/nourished report [player]` | Nutrition report |
-| `/nourished value <key> [player]` | Nutrient detail |
-| `/nourished reload` | Reload all data |
-| `/nourished invalidatecache` | Clear classification cache |
+After changing datapacks, run:
 
-For the full command reference including diagnostics, see the [MarieLib Commands Reference](https://github.com/kgbcupcake/MarieLib/wiki/Commands-Reference).
-
----
-
-## 🔍 Troubleshooting
-
-**Food shows no nutrients**
-
-Run `/nourished debug held` and review the trace — see [MarieLib Diagnostics](https://github.com/kgbcupcake/MarieLib/wiki/Diagnostics-and-Tracing).
-
-**Datapack changes not appearing**
-
-Run `/nourished reload`, then `/nourished invalidatecache` if needed.
-
----
-
-## 📚 Related Pages
-
-- [Getting Started](Getting-Started)
-- [Configuration](Configuration)
-- [Datapack Support](Datapack-Support)
-- [MarieLib Server Administration](https://github.com/kgbcupcake/MarieLib/wiki/Server-Administration)
+```text
+/reload

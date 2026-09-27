@@ -1,6 +1,6 @@
 # Getting Started
 
-Nourished adds a five-group nutrition system to Minecraft. Eat a variety of foods to stay balanced and earn passive buffs — let any group drop too low and you'll start feeling the effects.
+Nourished adds a nutrition system to Minecraft. Eat a variety of foods to keep your nutrient levels up and earn balance bonuses. Let a nutrient get too low and its configured penalty can take effect.
 
 ---
 
@@ -10,81 +10,66 @@ Nourished adds a five-group nutrition system to Minecraft. Eat a variety of food
 |---|---|
 | **Minecraft** | 1.21.1 |
 | **Mod Loader** | NeoForge 21.1.x |
-| **MarieLib** | 1.0.0+ (separate install, required) |
-| **Recommended** | Cloth Config, Patchouli |
+| **MariesLib** | 0.1.1-beta.5 or later (required) |
+| **Cloth Config** | Required |
+| **Patchouli** | Optional; adds the in-game guide |
+| **Java** | 21 |
 
 ---
 
 ## Installation
 
-1. Download the latest **Nourished** and **MarieLib** releases from Modrinth
-2. Place both jars in your `mods/` folder
-3. Launch the game — Nourished will generate its config files on first run
-
-No additional setup is required. Nourished automatically classifies food from installed mods through MarieLib's scanner.
+1. Download Nourished and MariesLib from [Modrinth](https://modrinth.com/mod/nourished).
+2. Place both mod jars in your `mods/` folder. Most launchers can install required dependencies automatically.
+3. Launch Minecraft. Nourished creates its configuration files on first run.
 
 ---
 
 ## How It Works
 
-Nourished tracks five food groups:
+Nourished includes five core nutrient groups:
 
-| Group | Neglect Penalty | Balance Buff |
-|---|---|---|
-| 🌾 Grains | Weakness I | ✓ |
-| 🥦 Vegetables | Slowness I | ✓ |
-| 🥩 Proteins | Mining Fatigue I | ✓ |
-| 🍎 Fruits | Unluck I | ✓ |
-| 🥛 Dairy | — | ✓ |
+| Group | Default low-level penalty |
+|---|---|
+| 🌾 Grains | Weakness |
+| 🥦 Vegetables | Slowness |
+| 🥩 Proteins | Mining Fatigue |
+| 🍎 Fruits | Unluck |
+| 🥛 Dairy | None |
 
-**Balance buff:** When all five groups are above 75%, you gain Health Boost I and Regeneration I passively.
+By default, all five nutrient groups contribute to your balance. When every nutrient is above 75%, Nourished grants Health Boost and Regeneration. The default low-level penalties begin below 25%; Dairy has no penalty by default.
 
-**Neglect penalty:** When any penalized group drops below 25%, the corresponding debuff applies until you eat enough of that group to recover.
-
-Dairy has no neglect penalty but still counts toward the balance buff.
+These effects and thresholds can be changed through Nourished's configuration and datapack support.
 
 ---
 
 ## The HUD
 
-Five color-coded bars appear on your screen while you play. Press **H** to enter edit mode: drag the HUD anywhere, resize it, and anchor it to any corner.
-
-See [HUD & Display](HUD-and-Display) for all customization options.
+Nourished displays nutrient bars while you play. Press **H** (default key) to enter HUD edit mode and reposition or resize the HUD. You can change the keybind in Minecraft's Controls settings.
 
 ---
 
 ## The Diet Screen
 
-Open your inventory and click the Nourished icon for a full nutrition overview: trend arrows, balance score, active effects, calorie tracking, recently eaten foods, and neglected categories.
+Press **N** (default key) to open the Diet Screen. It shows your nutrient levels and provides additional information such as balance, recent meals, and active effects. You can also open it with the Nourished button in your inventory when that button is enabled.
+
+The Diet Screen keybind can be changed in Minecraft's Controls settings.
 
 ---
 
 ## Mod Compatibility
 
-If a mod adds food with `FoodProperties`, Nourished handles it automatically through MarieLib's classification — no config files to write. For foods that aren't classified correctly, use [Datapack Support](Datapack-Support) or [Community Tags](Community-Tags).
+Nourished automatically classifies many foods from vanilla and other mods. It uses available food data, tags, compatibility data, and inference from item names and recipes. Recipe-based inference can help classify prepared foods, but it may not always match a mod author's intended nutrition.
 
-Recipe inheritance allows complex foods to inherit nutrients from their ingredients — a hamburger may contribute grains, proteins, vegetables, and dairy depending on its recipe.
-
----
-
-## After Updating
-
-If updating from an earlier 0.2.x version:
-
-1. Close Minecraft
-2. Delete `config/nourished/scanner_spec.json`
-3. Launch the game and load your world
-4. Run `/nourished invalidatecache`
-5. Leave and rejoin the world
-
-This forces Nourished to rebuild its food classification cache and scanner data.
+If an item is missing or classified incorrectly, use a datapack or appropriate food tags to provide or correct its classification. See [Datapack Support](Datapack-Support) and [Community Tags](Community-Tags).
 
 ---
 
 ## Need Help?
 
-- Framework/API questions → [MarieLib wiki](https://github.com/kgbcupcake/MarieLib/wiki)
-- Classification debugging → [MarieLib Diagnostics](https://github.com/kgbcupcake/MarieLib/wiki/Diagnostics-and-Tracing)
+- Food classification and datapacks → [Datapack Support](Datapack-Support)
+- Item tags → [Community Tags](Community-Tags)
+- Mod developer integration → [Nourished API Reference](https://github.com/kgbcupcake/nourished/blob/main/API.md)
 - Bug reports → [GitHub Issues](https://github.com/kgbcupcake/nourished/issues)
 
 ---

@@ -1,71 +1,76 @@
-# HUD & Display
+# Food Groups
 
-Nourished includes a **dynamic nutrient HUD**, a **dynamic Diet Screen**, and separate calorie-history and activity-log overlays. Client-side settings control their visibility and layout.
-
----
-
-## 🖥️ Dynamic Nutrient HUD
-
-The dynamic HUD is Nourished’s default nutrient display. It uses an editable panel layout that can be moved and resized, and adjusts to the nutrients currently being displayed. You can also customize its content scale, padding, orientation, visibility, and colors.
-
-### Edit the HUD
-
-Press **H** (default key) to enter HUD edit mode. Drag the panel to reposition it and use the resize handles to adjust its bounds. The edit screen also provides controls for content scale and padding. Press **H** again or **Esc** to exit.
-
-You can change the keybind in Minecraft's Controls settings.
-
-### HUD settings
-
-Open **Options → Mod Options → Nourished → HUD & Display** to adjust client display options. Available settings include:
-
-| Setting | What it does | Default |
-|---|---|---|
-| **Hide Above Threshold** | Hides non-zero bars at or above the selected nutrient level. Set to `1.0` to disable hiding. | `1.0` |
-| **Also Show Above Threshold** | Makes bars visible again at or above this level, even if the hide threshold would hide them. Set to `1.0` to disable. | `1.0` |
-| **Show Zero Nutrients** | Includes bars whose value is at or near zero. | Off |
-| **Reveal on Nutrient Gain** | Temporarily reveals a nutrient bar when that nutrient increases, even if threshold settings would hide it. | On |
-| **Vertical Layout** | Changes the arrangement of the nutrient bars. | Off |
-| **HUD Background Opacity** | Adjusts the HUD panel background transparency. | About 80% |
-| **Classic HUD Renderer** | Switches from the dynamic HUD to the earlier classic renderer. | Off |
-
-For example, setting **Hide Above Threshold** to `0.75` hides a non-zero bar when it reaches 75% or higher. **Also Show Above Threshold** can make bars visible again at or above its selected level.
-
-### Nutrient colors
-
-Use Nourished’s nutrient color editor to customize bar colors.
+Nourished includes five built-in nutrient groups: **fruits, vegetables, proteins, grains, and dairy**. Foods can contribute to one or more groups. Their classification may come from food data, tags, compatibility data, recipes, or inference, so examples are not guaranteed to have the same classification in every modpack.
 
 ---
 
-## 📋 Dynamic Diet Screen
+## ⚡ Quick Reference
 
-The dynamic Diet Screen is Nourished’s default nutrition overview. Its panels can display nutrient bars, balance information, calories, recent meals, food suggestions, and active effects. You can configure which panels appear and edit their layout.
+| Group | Default penalty below 25% |
+|---|---|
+| 🍎 Fruits | Unluck |
+| 🥦 Vegetables | Slowness |
+| 🥩 Proteins | Mining Fatigue |
+| 🌾 Grains | Weakness |
+| 🥛 Dairy | None |
 
-Press **N** (default key) to open the Diet Screen, or use the Nourished inventory button if enabled.
-
-Press **J** (default key) while the Diet Screen is open to enter edit mode. Drag the screen or its panels to reposition them, and use the resize handles to adjust their bounds. Press **J** again or **Esc** to exit. When enabled, you can also drag nutrient rows to change their order.
-
-> **Legacy renderer:** The Classic Diet Screen is legacy code starting with Nourished **0.2.8-beta**. The dynamic Diet Screen is the default and recommended interface.
-
-The Diet Screen keybind and client layout settings can be changed in Minecraft's Controls settings and Nourished's configuration screen.
+These are Nourished's default effects. Settings and datapacks can change nutrient definitions, thresholds, and effects.
 
 ---
 
-## 📊 Calorie History and Activity Log
+## The Five Groups
 
-Nourished also provides separate HUD panels for calorie history and tracked activity.
+### 🍎 Fruits
 
-| Overlay | Default edit key | Visibility setting |
-|---|---|---|
-| Calorie History HUD | **C** | Enable Calorie History HUD |
-| Activity Log HUD | **K** | Enable Activity Log HUD |
+The fruits group covers fruit and fruit-based foods as classified by Nourished's data and installed mods.
 
-Press the listed key to enter that panel's edit mode. You can change the keybinds in Minecraft's Controls settings.
+**Default low-level penalty:** Unluck, when the fruits level is below 25%.
+
+### 🥦 Vegetables
+
+The vegetables group covers vegetables and vegetable-based foods as classified by Nourished's data and installed mods.
+
+**Default low-level penalty:** Slowness, when the vegetables level is below 25%.
+
+### 🥩 Proteins
+
+The proteins group covers protein sources as classified by Nourished's data and installed mods.
+
+**Default low-level penalty:** Mining Fatigue, when the proteins level is below 25%.
+
+### 🌾 Grains
+
+The grains group covers grains and grain-based foods as classified by Nourished's data and installed mods.
+
+**Default low-level penalty:** Weakness, when the grains level is below 25%.
+
+### 🥛 Dairy
+
+The dairy group covers dairy foods as classified by Nourished's data and installed mods.
+
+**Default low-level penalty:** None. Dairy still has its own nutrient bar and contributes to nutrition balance.
+
+---
+
+## ❤️ Balance Bonus
+
+By default, Nourished grants **Health Boost I** and **Regeneration I** while every registered nutrient is above **75%**. With the five built-in groups and no additional nutrients registered, that means all five groups must be above 75%.
+
+The bonus ends when any registered nutrient falls to or below the threshold. The threshold and effects can be customized.
+
+---
+
+## 🥣 Foods with Multiple Nutrients
+
+Some foods may contribute to multiple nutrient groups. Nourished can use tags and compatibility data, and may infer classifications from item names and recipes. Prepared foods can inherit classifications from recipe ingredients when recipe inheritance is enabled.
+
+These methods are intended to improve coverage, but inferred classifications are not a guarantee of a food's intended nutritional meaning. Datapacks can provide or correct classifications. See [Datapack Support](Datapack-Support) and [Community Tags](Community-Tags).
 
 ---
 
 ## 📚 Related Pages
 
 - [Getting Started](Getting-Started)
-- [Configuration](Configuration)
-- [Food Groups](Food-Groups)
 - [Effects Reference](Effects-Reference)
+- [Community Tags](Community-Tags)
+- [Datapack Support](Datapack-Support)

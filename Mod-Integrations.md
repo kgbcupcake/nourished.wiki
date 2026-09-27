@@ -1,97 +1,65 @@
 # Mod Integrations
 
-Nourished includes dedicated integrations with select mods. Food from other mods is classified automatically through MarieLib — see the [MarieLib Compatibility Guide](https://github.com/kgbcupcake/MarieLib/wiki/Compatibility-Guide) for how auto-classification works.
+Nourished works with food from many mods. It uses Minecraft food data, item tags, compatibility data, and classification inference to determine which nutrients a food provides.
+
+Compatibility data does not necessarily mean a mod has a custom gameplay integration. Some entries help identify a mod or its items; others describe interactions that affect how Nourished behaves alongside that mod.
 
 ---
 
-## 🔧 Deep Integrations
+## 🍽️ Food Mod Support
 
-These mods have dedicated code-level integrations — installing them alongside Nourished unlocks additional mechanics.
+Food items that expose standard Minecraft food properties can be handled by Nourished's food and nutrition systems. Classification may also use tags, mod compatibility data, and recipe or item-name inference.
 
----
+Nourished includes compatibility data for many mods, including:
 
-### ⚡ Peak Stamina
+- Farmer's Delight and related add-ons
+- Croptopia and its add-ons
+- Pam's HarvestCraft 2
+- Create: Food
+- Let's Do food mods
+- Naturalist
+- Farm and Charm
+- More Delight and other Delight expansions
 
-**Mod ID:** `peakstamina`
-
-Your overall nutrition level directly affects Peak Stamina attributes. The integration uses your average nutrition across all five groups.
-
-| Average Nutrition | Effect |
-|---|---|
-| **Above 75%** | Stamina regen +25%, Max stamina +10%, Penalty decay rate +30% |
-| **25–75%** | No modifier |
-| **Below 25%** | Stamina regen −25%, Max stamina −15%, Stamina usage +25% |
-
-Toggles under **Mod Options → Nourished → Peak Stamina**:
-
-- Enable stamina usage modifier
-- Enable penalty decay modifier
-- Enable exhaustion duration modifier
+The exact classification of an item can vary with its tags, recipes, installed mods, and datapacks. To add or correct a classification, see [Datapack Support](Datapack-Support) and [Community Tags](Community-Tags).
 
 ---
 
-### 🌡️ Legendary Survival Overhaul (LSO)
+## ⚙️ Compatibility Settings
 
-**Mod ID:** `legendarysurvivaloverhaul`
+Nourished's compatibility settings let you control supported compatibility behaviors for detected mods. Depending on the entry, settings may include code compatibility and tag compatibility.
 
-Nourished connects your nutrition to LSO's temperature and health systems.
-
-| Average Nutrition | Effect |
-|---|---|
-| **Above 75%** | Thermal resistance +5, Broken heart resilience +25% |
-| **25–75%** | No modifier |
-| **Below 25%** | Thermal resistance −3 |
-
-Eating nutritious food also adds a small thirst saturation bonus through LSO's thirst system.
-
-Toggles under **Mod Options → Nourished → LSO**:
-
-- Enable thermal resistance modifier
-- Enable broken heart resilience modifier
-- Enable thirst saturation on eat
+Open the Nourished configuration screen and look under **Compatibility**. Available options depend on the mods detected in your installation.
 
 ---
 
-### 🧅 Spice of Life: Onion
+## 🌡️ Survival and Food-Related Mods
 
-**Mod ID:** `solonion`
+Some compatibility entries describe interactions with survival-overhaul mods, including Legendary Survival Overhaul, Cold Sweat, and Tough As Nails. These entries can tell Nourished how to behave when another mod has its own survival or effect systems; they should not be interpreted as a promise of custom nutrition bonuses.
 
-Nourished reads Spice of Life: Onion's food diversity score and applies a health modifier.
+Spice of Life: Onion has compatibility data used by Nourished's heavy-food behavior. When **Block Heavy Sources** is enabled and Spice of Life: Onion is installed, Nourished can use a food's nutrition value to determine whether it counts as a heavy source. Without that integration, items can use the `nourished:heavy_source` tag.
 
-| Diversity | Effect |
-|---|---|
-| **Above 75%** | Max health +15% |
-| **25–75%** | No modifier |
-| **Below 25%** | Max health −15% |
-
-Toggles under **Mod Options → Nourished → Spice of Life**:
-
-- Enable diversity health bonus
-- Enable diversity penalty
-- Enable heavy meal blocking
+Peak Stamina also has a compatibility entry, but this does not by itself establish a specific stamina bonus or penalty from Nourished.
 
 ---
 
-### 📖 Recipe Viewers — JEI / REI / EMI
+## 🧰 Recipe Viewers and Scripting
 
-Nourished injects nutrient bar tooltips into JEI, REI, and EMI. Hover over any food item to see which nutrient group it belongs to.
+Nourished provides nutrient information through its item tooltip integration. Recipe-viewer display support depends on the installed viewer and MariesLib integration.
 
-Activates automatically when any of these mods are installed (provided by MarieLib).
+Nourished also supports KubeJS for scripting events and startup registration. See [Nourished API Reference](https://github.com/kgbcupcake/nourished/blob/main/API.md) for the API overview and examples.
 
 ---
 
-## 🤝 Automatic Food Mod Support
+## 🧩 Adding Support for a Food Mod
 
-| Mod | Status |
-|---|---|
-| Farmer's Delight | ✅ Full |
-| Pam's HarvestCraft 2 | ✅ Full |
-| Create: Food | ✅ Full |
-| Croptopia | ✅ Full |
-| Farm & Charm | ✅ Full |
-| Any mod with FoodProperties | ✅ Auto-classified |
+Mod authors and datapack creators can provide more accurate food classifications without modifying Nourished:
 
-For classification issues, see [MarieLib Diagnostics](https://github.com/kgbcupcake/MarieLib/wiki/Diagnostics-and-Tracing).
+1. Add nutrient item tags or use community food tags.
+2. Provide datapack source classifications for specific items or tags.
+3. For Java integrations, use Nourished's public API.
+
+See [Community Tags](Community-Tags), [Datapack Support](Datapack-Support), and the [Nourished API Reference](https://github.com/kgbcupcake/nourished/blob/main/API.md).
 
 ---
 
@@ -100,4 +68,4 @@ For classification issues, see [MarieLib Diagnostics](https://github.com/kgbcupc
 - [Getting Started](Getting-Started)
 - [Food Groups](Food-Groups)
 - [Community Tags](Community-Tags)
-- [MarieLib Compatibility Guide](https://github.com/kgbcupcake/MarieLib/wiki/Compatibility-Guide)
+- [Datapack Support](Datapack-Support)

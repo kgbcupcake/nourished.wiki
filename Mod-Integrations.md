@@ -1,65 +1,57 @@
 # Mod Integrations
 
-Nourished works with food from many mods. It uses Minecraft food data, item tags, compatibility data, and classification inference to determine which nutrients a food provides.
+Nourished can process food from vanilla and modded content, but a mod being compatible does not necessarily mean it has a custom Nourished integration. Nourished uses standard Minecraft food data, item tags, compatibility data, recipe information, and classification inference in different parts of its food systems.
 
-Compatibility data does not necessarily mean a mod has a custom gameplay integration. Some entries help identify a mod or its items; others describe interactions that affect how Nourished behaves alongside that mod.
+A food being recognized as edible is not the same as its nutrient classification being guaranteed to match your expectations. Classification can vary depending on installed mods, tags, datapacks, and other available data.
 
 ---
 
-## 🍽️ Food Mod Support
+## 🍽️ Food Mod Compatibility
 
-Food items that expose standard Minecraft food properties can be handled by Nourished's food and nutrition systems. Classification may also use tags, mod compatibility data, and recipe or item-name inference.
+Nourished includes compatibility data for a range of mods, including Farmer's Delight and add-ons, Croptopia, Pam's HarvestCraft 2, Create: Food, Let's Do food mods, Naturalist, and Farm and Charm.
 
-Nourished includes compatibility data for many mods, including:
-
-- Farmer's Delight and related add-ons
-- Croptopia and its add-ons
-- Pam's HarvestCraft 2
-- Create: Food
-- Let's Do food mods
-- Naturalist
-- Farm and Charm
-- More Delight and other Delight expansions
-
-The exact classification of an item can vary with its tags, recipes, installed mods, and datapacks. To add or correct a classification, see [Datapack Support](Datapack-Support) and [Community Tags](Community-Tags).
+It also includes compatibility entries for some survival or gameplay mods, such as Cold Sweat, Legendary Survival Overhaul, Tough As Nails, Peak Stamina, and Spice of Life: Onion. These entries do not necessarily add custom nutrition effects or bonuses; their behavior depends on the compatibility data and the specific integration.
 
 ---
 
 ## ⚙️ Compatibility Settings
 
-Nourished's compatibility settings let you control supported compatibility behaviors for detected mods. Depending on the entry, settings may include code compatibility and tag compatibility.
+Open Nourished's configuration screen and look under **Compatibility**. The available settings depend on the mods detected in your installation.
 
-Open the Nourished configuration screen and look under **Compatibility**. Available options depend on the mods detected in your installation.
+Compatibility settings can include separate toggles for:
 
----
+- **Code compatibility** — registered compatibility behavior.
+- **Tag compatibility** — tag-based compatibility and classification.
 
-## 🌡️ Survival and Food-Related Mods
-
-Some compatibility entries describe interactions with survival-overhaul mods, including Legendary Survival Overhaul, Cold Sweat, and Tough As Nails. These entries can tell Nourished how to behave when another mod has its own survival or effect systems; they should not be interpreted as a promise of custom nutrition bonuses.
-
-Spice of Life: Onion has compatibility data used by Nourished's heavy-food behavior. When **Block Heavy Sources** is enabled and Spice of Life: Onion is installed, Nourished can use a food's nutrition value to determine whether it counts as a heavy source. Without that integration, items can use the `nourished:heavy_source` tag.
-
-Peak Stamina also has a compatibility entry, but this does not by itself establish a specific stamina bonus or penalty from Nourished.
+Nourished also reports detected mods in its compatibility screen. A detected mod is not necessarily a mod with dedicated, hand-authored compatibility data.
 
 ---
 
-## 🧰 Recipe Viewers and Scripting
+## 🧅 Spice of Life: Onion
 
-Nourished provides nutrient information through its item tooltip integration. Recipe-viewer display support depends on the installed viewer and MariesLib integration.
+When **Block Heavy Sources** is enabled and Spice of Life: Onion is installed, Nourished can use the food's nutrition value to determine whether it meets the configured heavy-source threshold.
 
-Nourished also supports KubeJS for scripting events and startup registration. See [Nourished API Reference](https://github.com/kgbcupcake/nourished/blob/main/API.md) for the API overview and examples.
+Without that integration, Nourished uses the `nourished:heavy_source` item tag for this behavior. Nourished also has an optional **Block Light Source** setting that uses the `nourished:light_source` item tag. These settings are configurable.
 
 ---
 
-## 🧩 Adding Support for a Food Mod
+## 🥕 Correcting Food Classification
 
-Mod authors and datapack creators can provide more accurate food classifications without modifying Nourished:
+If a food is classified incorrectly, you can adjust its data without changing Nourished:
 
-1. Add nutrient item tags or use community food tags.
-2. Provide datapack source classifications for specific items or tags.
-3. For Java integrations, use Nourished's public API.
+1. Add it to a suitable `nourished:nutrients/*` item tag.
+2. Add a source classification for an item or tag when you need explicit nutrient values.
+3. Use the scanner and its diagnostic tools to investigate how Nourished classified the item.
 
-See [Community Tags](Community-Tags), [Datapack Support](Datapack-Support), and the [Nourished API Reference](https://github.com/kgbcupcake/nourished/blob/main/API.md).
+See [Community Tags](Community-Tags) and [Datapack Support](Datapack-Support) for details.
+
+---
+
+## 🧰 KubeJS and Mod-Author Integrations
+
+Nourished has an optional, experimental KubeJS integration for startup registrations and gameplay events. See the [KubeJS Integration](KubeJS-Integration) page for examples.
+
+Java integrations can use Nourished's public API. See the [Nourished API Reference](https://github.com/kgbcupcake/nourished/blob/main/API.md).
 
 ---
 
@@ -69,3 +61,4 @@ See [Community Tags](Community-Tags), [Datapack Support](Datapack-Support), and 
 - [Food Groups](Food-Groups)
 - [Community Tags](Community-Tags)
 - [Datapack Support](Datapack-Support)
+- [KubeJS Integration](KubeJS-Integration)
